@@ -1,0 +1,15 @@
+# Normalise line endings so Windows and macOS/Linux contributors don't produce
+# diffs where every line appears changed.
+* text=auto eol=lf
+
+# Binary — never touch these.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+
+# Collapse lockfile noise in pull request reviews.
+package-lock.json linguist-generated=true -diff
