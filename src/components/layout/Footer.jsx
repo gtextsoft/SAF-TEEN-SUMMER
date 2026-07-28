@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { Mail, MapPin, Phone } from 'lucide-react'
+import { Mail, Phone } from 'lucide-react'
 import { navLinks, org } from '@/data/program'
 
 export default function Footer() {
@@ -91,21 +91,13 @@ export default function Footer() {
                   {org.phone}
                 </a>
               </li>
-              <li className="flex items-start gap-3">
-                <MapPin className="mt-0.5 size-4 shrink-0 text-accent-500" />
-                <span className="text-brand-400">{org.location}</span>
-              </li>
             </ul>
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col gap-3 border-t border-white/10 pt-8 text-xs text-brand-500 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-14 border-t border-white/10 pt-8 text-xs text-brand-500">
           <p>
             &copy; {year} {org.name}. All rights reserved.
-          </p>
-          <p>
-            The programme is free for selected participants — we will never ask
-            you to pay to apply.
           </p>
         </div>
       </div>

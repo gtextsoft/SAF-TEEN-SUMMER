@@ -12,7 +12,7 @@ export const org = {
   programme: 'Summer Tech & Creative Leadership Training',
   tagline:
     'Four weeks that turn teenagers from consumers of technology into creators of it.',
-  email: 'TODO@stephenakintayofoundation.org', // TODO: still needed — shown in the footer
+  email: 'info@stephenakintayofoundation.org',
   phone: '+234 816 790 1719',
   venue: 'Joe Faraday, Off Banana Island Road, Ikoyi, Lagos',
   socials: [
@@ -40,8 +40,8 @@ export const keyFacts = {
   ageRange: 'Ages 13 – 19',
   venue: 'Joe Faraday, Off Banana Island Road, Ikoyi',
   fee: '₦200,000 per participant',
-  startDate: 'TODO: confirm start date',
-  applicationDeadline: 'TODO: confirm deadline',
+  startDate: 'TODO: confirm start date', // not shown on the site yet
+  applicationDeadline: '9 August 2026',
 }
 
 export const stats = [

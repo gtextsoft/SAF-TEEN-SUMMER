@@ -133,14 +133,14 @@ src/
 Nearly all copy lives in [`src/data/program.js`](src/data/program.js) —
 schedule, venue, curriculum pillars, FAQs, nav links.
 
-**These placeholders are still marked `TODO` and must be filled before
-launch:**
+Contact email, phone, social links and the registration deadline
+(9 August 2026) are all set.
 
-- Foundation contact email — shown in the footer and on the
-  registration-complete page, currently `TODO@stephenakintayofoundation.org`
-- Programme start date and registration deadline
+**One placeholder remains**, marked `TODO` in `keyFacts`:
 
-Phone number and social links are set.
+- `startDate` — the programme start date. It is **not rendered anywhere** yet,
+  so it is safe to launch without it, but fill it in before adding a countdown
+  or a "starts on…" line.
 
 ### Brand colours
 
